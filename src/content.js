@@ -43,7 +43,7 @@ export const home = {
       },
       {
         title: 'Show the best comments on Shopify',
-        text: 'Proofy collects the comments and highlights the positive ones. You pick which appear on your product pages.'
+        text: 'Proofy collects the comments and automatically selects the positive ones to show on your product pages.'
       }
     ]
   },
