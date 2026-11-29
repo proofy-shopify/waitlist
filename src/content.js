@@ -81,17 +81,6 @@ export const home = {
       }
     ]
   },
-  guides: {
-    eyebrow: 'Learn more',
-    title: 'Guides to ad comments as social proof',
-    // Each card's summary is the `teaser` in src/content/landing.js
-    links: [
-      { href: '/shopify-social-proof', label: 'Shopify social proof' },
-      { href: '/facebook-comments-shopify', label: 'Facebook comments on Shopify' },
-      { href: '/instagram-comments-shopify', label: 'Instagram comments on Shopify' },
-      { href: '/facebook-ads-social-proof', label: 'Facebook ads social proof' }
-    ]
-  },
   faqTitle: 'Frequently asked questions',
   faqs: [
     {

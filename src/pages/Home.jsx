@@ -8,7 +8,6 @@ import { CtaPanel, SiteFooter } from '../components/SiteChrome';
 import ScrollDown from '../components/ScrollDown';
 import { stepVisuals, FeatureIcon, GapVisual } from '../components/StepVisuals';
 import { hero, footer, home } from '../content';
-import { landingByPath } from '../content/landing';
 
 export default function Home() {
   return (
@@ -103,22 +102,6 @@ export default function Home() {
                   <FeatureIcon name={f.icon} />
                   <h3 className="card__title">{f.title}</h3>
                   <p className="card__text">{f.text}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <section className="section" aria-labelledby="guides-title">
-            <p className="section__eyebrow">{home.guides.eyebrow}</p>
-            <h2 id="guides-title" className="section__title">{home.guides.title}</h2>
-            <ul className="cards cards--links">
-              {home.guides.links.map(g => (
-                <li key={g.href} className="card card--link">
-                  <FeatureIcon name={landingByPath[g.href].icon} />
-                  <h3 className="card__title">
-                    <a href={g.href}>{g.label}</a>
-                  </h3>
-                  <p className="card__text">{landingByPath[g.href].teaser}</p>
                 </li>
               ))}
             </ul>

@@ -7,7 +7,7 @@ export const landingPages = [
   {
     path: '/shopify-social-proof',
     icon: 'shopify',
-    // Short summary used on link cards (homepage guides, related guides)
+    // Short summary used on the "Related guides" link cards
     teaser: 'What social proof is, where it belongs on a product page, and how ad comments fit in.',
     crumb: 'Shopify social proof',
     title: 'Shopify Social Proof: Turn Ad Comments Into Trust | Proofy',
@@ -113,7 +113,7 @@ export const landingPages = [
   {
     path: '/facebook-comments-shopify',
     icon: 'facebook',
-    // Short summary used on link cards (homepage guides, related guides)
+    // Short summary used on the "Related guides" link cards
     teaser: 'Get Facebook ad comments out from under your ads and onto your product pages.',
     crumb: 'Facebook comments on Shopify',
     title: 'How to Use Facebook Ad Comments on Shopify | Proofy',
@@ -216,7 +216,7 @@ export const landingPages = [
   {
     path: '/instagram-comments-shopify',
     icon: 'instagram',
-    // Short summary used on link cards (homepage guides, related guides)
+    // Short summary used on the "Related guides" link cards
     teaser: 'Make short, enthusiastic Instagram ad comments work on a product page.',
     crumb: 'Instagram comments on Shopify',
     title: 'Instagram Comments on Shopify Product Pages | Proofy',
@@ -299,7 +299,7 @@ export const landingPages = [
   {
     path: '/facebook-ads-social-proof',
     icon: 'meta',
-    // Short summary used on link cards (homepage guides, related guides)
+    // Short summary used on the "Related guides" link cards
     teaser: 'Put the engagement you already paid for to work where shoppers decide to buy.',
     crumb: 'Facebook ads social proof',
     title: 'Facebook Ads Social Proof for Shopify Stores | Proofy',
