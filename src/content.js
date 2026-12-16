@@ -85,7 +85,7 @@ export const home = {
   faqs: [
     {
       q: 'What is Proofy?',
-      a: 'Proofy is a Shopify app that turns the positive comments on your Facebook and Instagram ads into social proof on your Shopify product pages. It’s launching soon, and you can join the waitlist for early access.'
+      a: 'Proofy is a Shopify review app that turns the positive comments on your Facebook and Instagram ads into product reviews and social proof on your Shopify product pages. It’s launching soon, and you can join the waitlist for early access.'
     },
     {
       q: 'How does Proofy work?',

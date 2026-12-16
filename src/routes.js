@@ -10,9 +10,9 @@ export const routes = [
   {
     path: '/',
     page: 'home',
-    title: 'Shopify Social Proof from Ad Comments | Proofy',
+    title: 'Get Shopify Reviews From Your Ad Comments | Proofy',
     description:
-      'Proofy: Automatically turn Facebook & Instagram ad comments into authentic Shopify product reviews. No manual copying, importing, or transferring.',
+      'Proofy is the Shopify review app that turns Facebook & Instagram ad comments into authentic product reviews, automatically. No copying or importing.',
     ogTitle: 'Proofy: your ad comments, now your best reviews',
     faqs: home.faqs,
     updated: HOME_UPDATED
